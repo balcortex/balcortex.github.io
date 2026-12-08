@@ -166,7 +166,7 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 * **Data Analytics:** Databricks, PySpark, Spark SQL, Delta Lake, Microsoft Azure, Python, pandas, NumPy, SQL.
 * **Dashboards and Web Development:** Streamlit, HTML, CSS, JavaScript.
-* **AI:** Retrieval-augmented generation (RAG), local models, agentic workflows.
+* **AI:** Large language models (LLMs), retrieval-augmented generation (RAG), local models, agentic workflows, digital twins.
 * **Machine Learning:** Time-series analysis and forecasting, natural language processing, image processing, Keras, scikit-learn.
 * **Reinforcement Learning:** RLlib, Stable-Baselines3, TF-Agents, OpenAI Gym.
 * **Energy Systems and Control:** Global energy modeling, photovoltaic system characterization and simulation, maximum power point tracking, optimal control, sliding mode control, state-space methods, and observers.
