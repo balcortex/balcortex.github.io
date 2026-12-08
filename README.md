@@ -164,12 +164,11 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Technical Skills
 
-* **Data Analytics:** Databricks, Microsoft Azure, Python, SQL, Apache Airflow, Kedro, Huawei Cloud.
-* **Dashboards and Web Development:** Streamlit, SQL-backed dashboards, HTML, CSS, JavaScript.
-* **AI**
-  * **Applied AI:** Retrieval-augmented generation (RAG), agentic workflows for pipeline and interface design.
-  * **Machine Learning:** Time-series analysis and forecasting, natural language processing, image processing, Keras, scikit-learn.
-  * **Reinforcement Learning:** RLlib, Stable-Baselines3, TF-Agents, OpenAI Gym.
+* **Data Analytics:** Databricks, Microsoft Azure, Python, SQL.
+* **Dashboards and Web Development:** Streamlit, HTML, CSS, JavaScript.
+* **AI:** Retrieval-augmented generation (RAG), local models, agentic workflows.
+* **Machine Learning:** Time-series analysis and forecasting, natural language processing, image processing, Keras, scikit-learn.
+* **Reinforcement Learning:** RLlib, Stable-Baselines3, TF-Agents, OpenAI Gym.
 * **Energy Systems and Control:** Global energy modeling, photovoltaic system characterization and simulation, maximum power point tracking, optimal control, sliding mode control, state-space methods, and observers.
 * **Additional Tools:** MATLAB, C, VHDL, MongoDB, Git, GitHub, GitLab.
 * **Project Management:** Agile, Scrum, Kanban, Atlassian Jira.
@@ -178,12 +177,12 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Soft Skills
 
-* Strong analytical mind and inclination for problem solving.
-* Self-motivated and accustomed to frequently learning and implementing new technologies.
-* Strong organizational skills and effective time management.
-* Ability to perform effectively under pressure.
-* Strong communication skills for technical and non-technical audiences.
-* Awareness of ethical issues in data science.
+* Analytical thinking and problem-solving.
+* Technical communication with technical and non-technical audiences.
+* Collaboration with business and technical teams.
+* Adaptability, initiative, and continuous learning.
+* Organization, time management, and working under pressure.
+* Ethical judgment in data science.
 
 # Languages
 
