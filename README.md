@@ -148,6 +148,8 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Workshops and Seminars
 
+* [Databricks Zero to Hero México Workshop (2026)](./assets/workshops/databricks_zero_to_hero_mexico.pdf)
+
 * [Efficient Computing in Python (2019)](./assets/workshops/efficient_python_seminar.pdf)
 
 * [4th Workshop on Monitoring, Diagnostics, and Fault-Tolerant Control (2016)](./assets/workshops/fault_diagnosis_workshop.pdf)
