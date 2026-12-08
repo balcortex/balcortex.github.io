@@ -28,6 +28,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Build resume PDF
+        uses: dante-ev/latex-action@latest
+        with:
+          root_file: resume.tex
+          working_directory: .
+      - name: Move resume PDF to assets
+        run: mv resume.pdf assets/resume.pdf
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll

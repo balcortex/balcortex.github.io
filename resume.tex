@@ -1,0 +1,159 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%	The MIT License (MIT)
+%
+%	Copyright (c) 2021 Jitin Nair
+%
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions:
+%	
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%	AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%	THE SOFTWARE.
+%	
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.9]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+\usepackage{supertabular}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{6pt}
+
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\usepackage{fontawesome5}
+
+\newenvironment{jobshort}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill & #2 \\[2.5pt]
+    \end{tabularx}
+    }
+    {
+    }
+
+\newenvironment{joblong}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill & #2 \\[2.5pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=2pt,label=--]
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    }
+
+\begin{document}
+
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%	TITLE
+%----------------------------------------------------------------------------------------
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\Huge{Baldwin Cortes, Ph.D.} \\[6pt]
+\href{https://balcortex.pages.dev/}{\raisebox{-0.05\height}\faGlobe \ Website} \ $|$ \ 
+\href{https://github.com/balcortex}{\raisebox{-0.05\height}\faGithub\ GitHub} \ $|$ \ 
+\href{https://linkedin.com/in/balcortex}{\raisebox{-0.05\height}\faLinkedin\ LinkedIn} \ $|$ \ 
+\href{mailto:balcortex@hotmail.com}{\raisebox{-0.05\height}\faEnvelope \ balcortex@hotmail.com} \ $|$ \ 
+\href{tel:+524437164556}{\raisebox{-0.05\height}\faMobile \ (+52) 443.716.4556} \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%	SUMMARY
+%----------------------------------------------------------------------------------------
+\section{Summary}
+Electrical engineer and data scientist working across machine learning, energy systems, and applied analytics, building models and tools that help people understand how systems behave and make decisions with data. Ph.D. research focused on applying machine learning and control methods to improve power extraction from solar photovoltaic systems, alongside time-series forecasting, global energy modeling, and energy transition visualizations. As a Business Analyst at Sproule ERCE, I apply that background to automating forecasting workflows, building Databricks and SQL data pipelines, deploying Streamlit dashboards, and developing local LLM/RAG tools to make models easier to understand.
+
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE
+%----------------------------------------------------------------------------------------
+\section{Experience}
+
+\begin{joblong}{Business Analyst - Sproule ERCE, Mexico}{Nov 2026 - Present}
+    \item Automated a monthly Excel-based forecasting workflow (acquisition, cleaning, transformation, and reporting), substantially reducing manual effort and eliminating copy/paste and row-alignment errors.
+    \item Designed and built a local retrieval-augmented generation (RAG) tool indexing shared spreadsheets, reports, presentations, and videos to answer questions about the forecasting model and workflow.
+    \item Integrated multiple oil supply, demand, and market datasets across Databricks ingestion pipelines and an automated Excel export pipeline.
+    \item Built and deployed SQL-backed Streamlit dashboards used by the pricing team to produce company-wide forecasts, leveraging AI agents for pipeline transformations and UI design.
+\end{joblong}
+
+\begin{joblong}{Associate, Energy Insights - Sproule ERCE, Mexico}{Aug 2024 - Oct 2026}
+    \item Developed Sproule's World Energy Models, integrating historical data and scenarios for energy-transition analysis.
+    \item Built reproducible data pipelines using Python, PySpark, Spark SQL, and Delta tables, supporting migration to Azure Databricks and harmonizing energy, emissions, and economic datasets.
+    \item Developed interactive dashboards and Sankey visualizations to trace energy and emissions flows across historical trends and transition scenarios.
+    \item Applied LLMs and research agents to technical research, document analysis, and AI-assisted coding, testing, and documentation workflows.
+\end{joblong}
+
+\begin{joblong}{Machine Learning Engineer - G2i Inc., USA (In partnership with Scale AI)}{Jun 2024 - Aug 2024}
+    \item Evaluated LLM-generated code and responses, documenting rationale and recommending improvements.
+    \item Solved programming problems and wrote test cases to verify correctness and efficiency.
+\end{joblong}
+
+\begin{joblong}{Research Scientist (Ph.D. graduate) - UMSNH, Mexico}{Mar 2018 - Feb 2022}
+    \item Processed 4M+ irradiance/temperature measurements and evaluated neural networks for electricity and solar forecasting.
+    \item Developed neural-network and deep reinforcement learning methods for PV characterization and MPPT, publishing peer-reviewed journal and conference papers.
+\end{joblong}
+
+\begin{jobshort}{Adjunct Professor - UMSNH, Mexico}{Oct 2015 - Aug 2019}
+    Lectured courses in Digital Electronics, Digital Control, Microcontrollers, and Instrumentation.
+\end{jobshort}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2018 - 2022 & Ph.D. in Electrical Engineering at \textbf{Universidad Michoacana (UMSNH)} \hfill (GPA: 4.0/4.0) \\
+2015 - 2017 & M.Sc. in Electrical Engineering at \textbf{Universidad Michoacana (UMSNH)} \hfill (GPA: 4.0/4.0) \\
+2009 - 2014 & B.Sc. (\textit{Hons}) in Electronics Engineering at \textbf{Universidad Michoacana (UMSNH)} \hfill (GPA: 3.7/4.0) \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%	LANGUAGES
+%----------------------------------------------------------------------------------------
+\section{Languages}
+Spanish (Native), English (C1)
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+Data Analytics & Databricks, PySpark, Spark SQL, Delta Lake, Microsoft Azure, Python, pandas, NumPy, SQL \\
+AI \& ML & LLMs, RAG, Agentic Workflows, Time-Series Forecasting, NLP, Keras, scikit-learn, RLlib \\
+Dashboards \& Tools & Streamlit, HTML, CSS, JavaScript, Git, GitHub, GitLab, MongoDB, Atlassian Jira \\
+\end{tabularx}
+
+\vfill
+\center{\footnotesize Last updated: \today}
+
+\end{document}
