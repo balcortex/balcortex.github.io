@@ -89,19 +89,21 @@ As a Business Analyst at Sproule ERCE, I apply that background to automating for
 
 # Education
 
-### [Ph.D. in Electrical Engineering (2018-2022)](./assets/degrees/degree_phd_digital.pdf)
+### [Ph.D. in Electrical Engineering (2018-2022)](./img/degree_phd.jpeg)
+
+[Digital degree certificate (PDF)](./assets/degrees/degree_phd_digital.pdf)
 
 Thesis: [Deep Reinforcement Learning and Demonstrations Applied to Global Maximum Power Point Tracking in Photovoltaic Systems](./assets/thesis/thesis_phd.pdf)
 
 Universidad Michoacana de San Nicolás de Hidalgo, México
 
-### M.Sc. in Electrical Engineering (2015-2017)
+### [M.Sc. in Electrical Engineering (2015-2017)](./img/degree_masters.jpg)
 
 Thesis: [Design of a Takagi-Sugeno Fuzzy Observer for an 11-Tray Batch Binary Distillation Column](./assets/thesis/thesis_masters.pdf)
 
 Universidad Michoacana de San Nicolás de Hidalgo, México
 
-### B.Sc. (Hons) in Electronics Engineering (2009-2014)
+### [B.Sc. (Hons) in Electronics Engineering (2009-2014)](./img/degree_bachelors.jpg)
 
 Thesis: [Portable Digital Oscilloscope with Bluetooth Communication, Based on Signal Processor and Android Device](./assets/thesis/thesis_bachelors.pdf)
 
