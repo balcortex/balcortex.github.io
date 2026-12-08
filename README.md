@@ -16,11 +16,9 @@ Name: Baldwin Rainiero Cortes Hernandez
 
 Degree: [Ph.D. in Electrical Engineering](./assets/degrees/degree_phd_digital.pdf)
 
-Role: Machine Learning Engineer and Data Scientist
+Role: Business Analyst at Sproule ERCE
 
 Website: [balcortex.pages.dev](https://balcortex.pages.dev/)
-
-Age: 35
 
 Citizenship: Mexican
 
@@ -172,19 +170,14 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Technical Skills
 
-* **PV Systems:** Modelling, Characterization, Simulation, Maximum Power Point Tracking.
-* **Time Series:** Analysis, Modelling, Forecasting.
-* **Automatic Control:** Optimal Control, Sliding Modes, State Space, Observers.
-* **Programming:** Python, MATLAB, C, JavaScript, VHDL.
-* **Machine Learning:** PyTorch, TensorFlow, Keras, Scikit-Learn.
-* **Deep Learning:** NLP and Image Processing.
-* **Deep Reinforcement Learning:** RLlib, Stable Baselines3, TF Agents, Open AI Gym.
-* **Big Data:** Apache Spark, Databricks, Delta Lake.
-* **Cloud Services:** Microsoft Azure, Huawei Cloud.
-* **Web Development:** HTML5, JavaScript, CSS3.
-* **Database:** SQL, MongoDB.
-* **Version control:** Git, GitHub, GitLab.
-* **Workflow Management**: Apache Airflow, Kedro.
+* **Data Analytics:** Databricks, Microsoft Azure, Python, SQL, Apache Airflow, Kedro, Huawei Cloud.
+* **Dashboards and Web Development:** Streamlit, SQL-backed dashboards, HTML, CSS, JavaScript.
+* **AI**
+  * **Applied AI:** Retrieval-augmented generation (RAG), agentic workflows for pipeline and interface design.
+  * **Machine Learning:** Time-series analysis and forecasting, natural language processing, image processing, Keras, scikit-learn.
+  * **Reinforcement Learning:** RLlib, Stable-Baselines3, TF-Agents, OpenAI Gym.
+* **Energy Systems and Control:** Global energy modeling, photovoltaic system characterization and simulation, maximum power point tracking, optimal control, sliding mode control, state-space methods, and observers.
+* **Additional Tools:** MATLAB, C, VHDL, MongoDB, Git, GitHub, GitLab.
 * **Project Management:** Agile, Scrum, Kanban, Atlassian Jira.
 
 
