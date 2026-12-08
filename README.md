@@ -18,6 +18,8 @@ Degree: [Ph.D. in Electrical Engineering](./assets/degrees/degree_phd_digital.pd
 
 Role: Machine Learning Engineer and Data Scientist
 
+Website: [balcortex.pages.dev](https://balcortex.pages.dev/)
+
 Age: 35
 
 Citizenship: Mexican
