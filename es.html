@@ -1,8 +1,9 @@
 ---
 layout: default
 lang: es
+permalink: /es/
 ---
-{% capture cv_source %}{% include_relative ../README.es.md %}{% endcapture %}
+{% capture cv_source %}{% include_relative README.es.md %}{% endcapture %}
 {% comment %}Ignore commented-out Markdown headings when dividing the CV.{% endcomment %}
 {% assign source_fragments = cv_source | split: '<!--' %}
 {% capture cv_source %}{% for fragment in source_fragments %}{% if forloop.first %}{{ fragment }}{% else %}{% assign uncommented_fragments = fragment | split: '-->' %}{{ uncommented_fragments | shift | join: '-->' }}{% endif %}{% endfor %}{% endcapture %}

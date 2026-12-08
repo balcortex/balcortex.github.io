@@ -2,9 +2,9 @@
 {%- if page.lang == 'es' -%}
   {%- assign is_es = true -%}
 {%- endif -%}
-{%- if page.path == 'index.html' or page.path == 'es/index.html' -%}
+{%- if page.path == 'index.html' or page.path == 'es.html' -%}
   {%- if is_es -%}
-    {%- capture profile_readme -%}{% include_relative ../README.es.md %}{%- endcapture -%}
+    {%- capture profile_readme -%}{% include_relative README.es.md %}{%- endcapture -%}
   {%- else -%}
     {%- capture profile_readme -%}{% include_relative README.md %}{%- endcapture -%}
   {%- endif -%}
@@ -78,7 +78,7 @@
         <aside class="profile-highlights" aria-label="{% if is_es %}Resumen de habilidades y educación{% else %}Skills and education overview{% endif %}">
           <div><h2>{% if is_es %}Analítica de Datos{% else %}Data Analytics{% endif %}</h2><p>Databricks<br>Microsoft Azure<br>Python · SQL<br>{% if is_es %}Tableros{% else %}Dashboards{% endif %}</p></div>
           <div><h2>{% if is_es %}IA{% else %}AI{% endif %}</h2><p>{% if is_es %}RAG · Flujos agénticos<br>Modelos locales<br>Aprendizaje automático<br>Aprendizaje por refuerzo<br>Pronóstico de series temporales{% else %}RAG · Agentic workflows<br>Local Models<br>Machine learning<br>Reinforcement learning<br>Time-series forecasting{% endif %}</p></div>
-          {% if page.path == 'index.html' or page.path == 'es/index.html' %}
+          {% if page.path == 'index.html' or page.path == 'es.html' %}
             {% if is_es %}
               {% capture education_heading %}
 # Educación
