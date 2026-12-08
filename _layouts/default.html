@@ -1,25 +1,33 @@
-{%- if page.path == 'index.html' -%}
-  {%- capture profile_readme -%}{% include_relative README.md %}{%- endcapture -%}
+{%- assign is_es = false -%}
+{%- if page.lang == 'es' -%}
+  {%- assign is_es = true -%}
+{%- endif -%}
+{%- if page.path == 'index.html' or page.path == 'es/index.html' -%}
+  {%- if is_es -%}
+    {%- capture profile_readme -%}{% include_relative ../README.es.md %}{%- endcapture -%}
+  {%- else -%}
+    {%- capture profile_readme -%}{% include_relative README.md %}{%- endcapture -%}
+  {%- endif -%}
   {%- capture newline %}
 {% endcapture -%}
   {%- assign profile_lines = profile_readme | split: newline -%}
   {%- for line in profile_lines -%}
     {%- if line contains '](' -%}
       {%- assign link = line | split: '](' | last | split: ')' | first -%}
-      {%- if line contains 'src="img/icons/envelope-regular.svg"' -%}
+      {%- if line contains 'src="img/icons/envelope-regular.svg"' or line contains 'src="/img/icons/envelope-regular.svg"' -%}
         {%- assign email_link = link -%}
-      {%- elsif line contains 'src="img/icons/linkedin.svg"' -%}
+      {%- elsif line contains 'src="img/icons/linkedin.svg"' or line contains 'src="/img/icons/linkedin.svg"' -%}
         {%- assign linkedin_link = link -%}
-      {%- elsif line contains 'src="img/icons/github.svg"' -%}
+      {%- elsif line contains 'src="img/icons/github.svg"' or line contains 'src="/img/icons/github.svg"' -%}
         {%- assign github_link = link -%}
-      {%- elsif line contains 'Website: [' -%}
+      {%- elsif line contains 'Website: [' or line contains 'Sitio web: [' -%}
         {%- assign website_link = link -%}
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
 {%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'en-US' }}">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,16 +38,20 @@
     <script src="{{ '/assets/js/profile.js' | relative_url }}" defer></script>
   </head>
   <body class="professional-profile">
-    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip-link" href="#main-content">{% if is_es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
     <div class="wrapper">
       <header class="profile-sidebar">
         <img class="profile-photo" src="{{ site.logo | relative_url }}" alt="Baldwin Cortes" width="172" height="218">
         <div class="profile-introduction">
           <h1>{{ site.title | escape }}</h1>
-          <p class="profile-role">Business Analyst at Sproule ERCE</p>
-          <p>Mexico<br>Ph.D. in Electrical Engineering</p>
+          <p class="profile-role">{% if is_es %}Analista de Negocios en Sproule ERCE{% else %}Business Analyst at Sproule ERCE{% endif %}</p>
+          <p>{% if is_es %}México<br>Doctorado en Ingeniería Eléctrica{% else %}Mexico<br>Ph.D. in Electrical Engineering{% endif %}</p>
           {% assign contact_links = email_link | append: '|' | append: linkedin_link | append: '|' | append: github_link | append: '|' | append: website_link | split: '|' %}
-          {% assign contact_labels = 'Email|LinkedIn|GitHub|Website' | split: '|' %}
+          {% if is_es %}
+            {% assign contact_labels = 'Correo|LinkedIn|GitHub|Sitio web' | split: '|' %}
+          {% else %}
+            {% assign contact_labels = 'Email|LinkedIn|GitHub|Website' | split: '|' %}
+          {% endif %}
           {% assign contact_separator = '' %}
           {% if contact_links.size > 0 %}
             <p class="profile-contact">
@@ -52,31 +64,42 @@
             </p>
           {% endif %}
         </div>
-        <nav class="profile-navigation" aria-label="Profile sections">
-          <a href="#about-me" data-profile-view="about-me">About Me</a>
-          <a href="#experience" data-profile-view="experience">Experience</a>
-          <a href="#certifications" data-profile-view="certifications">Certifications</a>
-          <a href="#publications" data-profile-view="publications">Publications</a>
+        <nav class="profile-navigation" aria-label="{% if is_es %}Secciones del perfil{% else %}Profile sections{% endif %}">
+          <a href="#about-me" data-profile-view="about-me">{% if is_es %}Acerca de mí{% else %}About Me{% endif %}</a>
+          <a href="#experience" data-profile-view="experience">{% if is_es %}Experiencia{% else %}Experience{% endif %}</a>
+          <a href="#certifications" data-profile-view="certifications">{% if is_es %}Certificaciones{% else %}Certifications{% endif %}</a>
+          <a href="#publications" data-profile-view="publications">{% if is_es %}Publicaciones{% else %}Publications{% endif %}</a>
+          {% if is_es %}
+            <a href="{{ '/' | relative_url }}" lang="en">English (EN)</a>
+          {% else %}
+            <a href="{{ '/es/' | relative_url }}" lang="es">Español (ES)</a>
+          {% endif %}
         </nav>
-        <aside class="profile-highlights" aria-label="Skills and education overview">
-          <div><h2>Data Analytics</h2><p>Databricks<br>Microsoft Azure<br>Python · SQL<br>Dashboards</p></div>
-          <div><h2>AI</h2><p>RAG · Agentic workflows<br>Local Models<br>Machine learning<br>Reinforcement learning<br>Time-series forecasting</p></div>
-          {% if page.path == 'index.html' %}
-            {% capture education_heading %}
+        <aside class="profile-highlights" aria-label="{% if is_es %}Resumen de habilidades y educación{% else %}Skills and education overview{% endif %}">
+          <div><h2>{% if is_es %}Analítica de Datos{% else %}Data Analytics{% endif %}</h2><p>Databricks<br>Microsoft Azure<br>Python · SQL<br>{% if is_es %}Tableros{% else %}Dashboards{% endif %}</p></div>
+          <div><h2>{% if is_es %}IA{% else %}AI{% endif %}</h2><p>{% if is_es %}RAG · Flujos agénticos<br>Modelos locales<br>Aprendizaje automático<br>Aprendizaje por refuerzo<br>Pronóstico de series temporales{% else %}RAG · Agentic workflows<br>Local Models<br>Machine learning<br>Reinforcement learning<br>Time-series forecasting{% endif %}</p></div>
+          {% if page.path == 'index.html' or page.path == 'es/index.html' %}
+            {% if is_es %}
+              {% capture education_heading %}
+# Educación
+{% endcapture %}
+            {% else %}
+              {% capture education_heading %}
 # Education
 {% endcapture %}
+            {% endif %}
             {% capture next_heading %}
 # {% endcapture %}
             {% if profile_readme contains education_heading %}
               {% assign education_section = profile_readme | split: education_heading | last | split: next_heading | first %}
               {% assign degree_entries = education_section | split: '### ' %}
               <div>
-                <h2>Education</h2>
+                <h2>{% if is_es %}Educación{% else %}Education{% endif %}</h2>
                 {% for entry in degree_entries %}
                   {% assign degree_lines = entry | strip | split: newline %}
                   {% assign degree_heading = degree_lines | first | remove_first: '[' %}
                   {% assign degree_level = degree_heading | split: ' ' | first %}
-                  {% if degree_level == 'Ph.D.' or degree_level == 'M.Sc.' %}
+                  {% if degree_level == 'Ph.D.' or degree_level == 'M.Sc.' or degree_level == 'Doctorado' or degree_level == 'Maestría' %}
                     {% assign degree_title = degree_heading | split: ' (' | first | replace_first: ' in ', ', ' %}
                     {% assign degree_dates = degree_heading | split: ' (' | last | split: ')' | first | replace: '-', '–' %}
                     {% assign university = degree_lines | last | strip | replace: 'Universidad Michoacana de San Nicolás de Hidalgo, México', 'UMSNH' %}
@@ -85,14 +108,20 @@
                 {% endfor %}
               </div>
             {% endif %}
-            {% capture languages_heading %}
+            {% if is_es %}
+              {% capture languages_heading %}
+# Idiomas
+{% endcapture %}
+            {% else %}
+              {% capture languages_heading %}
 # Languages
 {% endcapture %}
+            {% endif %}
             {% if profile_readme contains languages_heading %}
               {% assign languages_section = profile_readme | split: languages_heading | last %}
               {% assign languages_section = languages_section | split: next_heading | first | strip %}
               {% assign language_items = languages_section | split: '* ' %}
-              <div><h2>Languages</h2><p>
+              <div><h2>{% if is_es %}Idiomas{% else %}Languages{% endif %}</h2><p>
                 {%- for language in language_items offset:1 -%}
                   {{- language | strip | escape | replace: ' - ', ' · ' -}}
                   {%- unless forloop.last -%}<br>{%- endunless -%}
@@ -107,7 +136,7 @@
       </main>
       <footer class="profile-footer">
         <p>Baldwin Cortes{% if email_link %} · <a href="{{ email_link | escape }}">{{ email_link | remove_first: 'mailto:' | escape }}</a>{% endif %}</p>
-        <p><small>Hosted on GitHub Pages · <a href="https://github.com/pages-themes/minimal">Minimal theme</a></small></p>
+        <p><small>{% if is_es %}Alojado en GitHub Pages · <a href="https://github.com/pages-themes/minimal">Tema Minimal</a>{% else %}Hosted on GitHub Pages · <a href="https://github.com/pages-themes/minimal">Minimal theme</a>{% endif %}</small></p>
       </footer>
     </div>
   </body>

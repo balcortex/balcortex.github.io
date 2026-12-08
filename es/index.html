@@ -1,0 +1,58 @@
+---
+layout: default
+lang: es
+---
+{% capture cv_source %}{% include_relative ../README.es.md %}{% endcapture %}
+{% comment %}Ignore commented-out Markdown headings when dividing the CV.{% endcomment %}
+{% assign source_fragments = cv_source | split: '<!--' %}
+{% capture cv_source %}{% for fragment in source_fragments %}{% if forloop.first %}{{ fragment }}{% else %}{% assign uncommented_fragments = fragment | split: '-->' %}{{ uncommented_fragments | shift | join: '-->' }}{% endif %}{% endfor %}{% endcapture %}
+{% capture heading_separator %}
+# {% endcapture %}
+{% capture newline %}
+|{% endcapture %}
+{% assign newline = newline | remove: '|' %}
+{% assign cv_sections = cv_source | split: heading_separator %}
+<section id="about-me" class="profile-view" aria-label="Acerca de mí">
+  {% for block in cv_sections %}
+    {% assign section_title = block | split: newline | first | strip %}
+    {% if section_title == 'Acerca de mí' %}
+      {% include profile-section.html block=block %}
+    {% endif %}
+  {% endfor %}
+  {% for block in cv_sections %}
+    {% assign section_title = block | split: newline | first | strip %}
+    {% case section_title %}
+      {% when 'Información básica', 'Educación', 'Premios y distinciones', 'Talleres y seminarios', 'Habilidades técnicas', 'Habilidades blandas', 'Idiomas' %}
+        {% include profile-section.html block=block %}
+    {% endcase %}
+  {% endfor %}
+</section>
+<section id="experience" class="profile-view" aria-label="Experiencia">
+  {% for block in cv_sections %}
+    {% assign section_title = block | split: newline | first | strip %}
+    {% if section_title == 'Experiencia laboral' %}
+      {% include profile-section.html block=block %}
+    {% endif %}
+  {% endfor %}
+</section>
+<section id="certifications" class="profile-view" aria-label="Certificaciones">
+  <h2>Certificaciones</h2>
+  <div class="certification-badges" aria-label="Insignias de certificación">
+    {{ cv_sections | first | markdownify }}
+  </div>
+  {% for block in cv_sections %}
+    {% assign section_title = block | split: newline | first | strip %}
+    {% if section_title == 'Certificaciones' %}
+      {% assign cert_lines = block | split: newline %}
+      {{ cert_lines | shift | join: newline | markdownify }}
+    {% endif %}
+  {% endfor %}
+</section>
+<section id="publications" class="profile-view" aria-label="Publicaciones">
+  {% for block in cv_sections %}
+    {% assign section_title = block | split: newline | first | strip %}
+    {% if section_title == 'Publicaciones' %}
+      {% include profile-section.html block=block %}
+    {% endif %}
+  {% endfor %}
+</section>
