@@ -1,7 +1,7 @@
 <!-- # Bal Cortex -->
 
 
-<a href='https://www.credly.com/badges/bf3437ed-8755-42a4-8d4d-944e41ac151d/public_url'><img src='https://images.credly.com/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png' width=150 alt='Google Data Analytics Certificate' /></a>
+<a href='https://www.credly.com/badges/65a5a8c2-f830-4c3f-b1d7-71ff658565b2/public_url'><img src='https://images.credly.com/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png' width=150 alt='Google Data Analytics Certificate' /></a>
 <a href='https://www.credly.com/badges/bf3437ed-8755-42a4-8d4d-944e41ac151d/public_url'><img src='https://images.credly.com/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png' width=150 alt='Google Advanced Data Analytics Certificate' /></a>
 <a href='https://www.credly.com/badges/40e504c8-b856-4fcf-8f40-0afa93d13157/public_url'><img src='https://images.credly.com/images/dfcd0d51-de72-4e1c-8f8c-11dad7711124/image.png' width=150 alt='DeepLearning.AI Deep Learning Specialization' /></a>
 <a href='https://learn.microsoft.com/api/credentials/share/en-us/BalCortex-1314/301A742B2A6B5A18?sharingId=9F06F8927A5B57D5'><img src='https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg?branch=main' width=150 alt='Microsoft Certified Azure AI Fundamentals' /></a>
@@ -109,7 +109,7 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Certifications
 
-* [DeepLearning AI: Generative AI with Large Language Models (2026)](./assets/certifications/coursera_generative_ai_with_llms.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/verify/OG99BWV2UT9E)
+* [DeepLearning.AI: Generative AI with Large Language Models (2026)](./assets/certifications/coursera_generative_ai_with_llms.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/verify/OG99BWV2UT9E)
 
 * [Packt: Mastering Azure Databricks for Data Engineers Specialization (2026)](./assets/certifications/coursera_azure_databricks.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/specialization/OQJSAKZDPQT0)
 
@@ -127,11 +127,11 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 * [Huawei Advanced Training on Artificial Intelligence (2024 - China)](./assets/certifications/huawei_ia_1000_certificate.pdf)
 
-* [DeepLearning AI Deep Learning Specialization (2024)](./assets/certifications/coursera_deep_learning.pdf) - [[Online]](https://coursera.org/share/5efc194d1d5a7cad51fd511c4236ce45)
+* [DeepLearning.AI Deep Learning Specialization (2024)](./assets/certifications/coursera_deep_learning.pdf) - [[Online]](https://coursera.org/share/5efc194d1d5a7cad51fd511c4236ce45)
 
 * [Huawei Certified ICT Associate-AI (2024)](./assets/certifications/huawei_certification.pdf)
 
-* [Stanford University & DeepLearning AI Machine Learning Specialization (2023)](./assets/certifications/coursera_machine_learning.pdf) - [[Online]](https://coursera.org/verify/specialization/B6BQZ3H9B2QS)
+* [Stanford University & DeepLearning.AI Machine Learning Specialization (2023)](./assets/certifications/coursera_machine_learning.pdf) - [[Online]](https://coursera.org/verify/specialization/B6BQZ3H9B2QS)
 
 * [Microsoft Certified: Azure AI Fundamentals (2023)](./assets/certifications/microsoft_azure_ai_fundamentals.pdf) - [[Online]](https://learn.microsoft.com/api/credentials/share/en-us/BalCortex-1314/301A742B2A6B5A18?sharingId)
 
@@ -198,7 +198,7 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 DOI: [10.1109/ropec53248.2021.9668084](https://doi.org/10.1109/ropec53248.2021.9668084)
 
-Part of ISBN: [9781665434270](https://www.worldcat.org/isbn/9781665434287)
+Part of ISBN: [9781665434287](https://www.worldcat.org/isbn/9781665434287)
 
 ### System-Independent Irradiance Sensorless ANN-Based MPPT for Photovoltaic Systems in Electric Vehicles
 
@@ -218,7 +218,7 @@ Solar Energy
 
 DOI: [10.1016/j.solener.2019.12.012](https://doi.org/10.1016/j.solener.2019.12.012)
 
-Part of ISBN: [0038-092X](https://portal.issn.org/resource/ISSN/0038-092X)
+Part of ISSN: [0038-092X](https://portal.issn.org/resource/ISSN/0038-092X)
 
 ### Prediction of the Solar Resource through Differences
 
