@@ -45,7 +45,14 @@ Experienced engineer with expertise in renewable energy systems, data science, a
 # Work Experience
 
 ### Sproule ERCE, Mexico
-*Associate, Energy Insights*, August 2024 - Present
+*Business Analyst*, November 2026 - Present
+
+* Helped automate a monthly Excel-based forecasting workflow, including data acquisition, cleaning, transformation, and report generation.
+* Built a local retrieval-augmented generation (RAG) tool to answer questions about the forecasting model and its monthly workflow using spreadsheets, reports, presentations, and videos.
+* Introduced oil supply and demand datasets to give the pricing team more market context for pricing decisions.
+* Build data pipelines in Databricks and deploy Streamlit dashboards backed by SQL queries. Use AI agents to help design pipeline transformations and dashboard interfaces.
+
+*Associate, Energy Insights*, August 2024 - October 2026
 
 * Developed Sproule's World Energy Models, integrating historical data and future scenarios to assess energy-transition pathways.
 * Built reproducible data pipelines using Python, PySpark, Spark SQL, and Delta tables, and supported the migration of modeling and analytical workflows to Azure Databricks. Harmonized energy, emissions, economic, and scenario datasets through data-quality controls.
