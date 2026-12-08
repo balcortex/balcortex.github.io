@@ -187,7 +187,6 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 * Spanish - Native
 * English - C1
-* Portuguese - A1
 
 # Publications
 
