@@ -48,16 +48,16 @@
           <p>{% if is_es %}México<br>Doctorado en Ingeniería Eléctrica{% else %}Mexico<br>Ph.D. in Electrical Engineering{% endif %}</p>
           {% assign contact_links = email_link | append: '|' | append: linkedin_link | append: '|' | append: github_link | append: '|' | append: website_link | split: '|' %}
           {% if is_es %}
-            {% assign contact_labels = 'Correo|LinkedIn|GitHub|Sitio web' | split: '|' %}
+            {% assign contact_labels = 'Correo|LinkedIn|GitHub|Portafolio' | split: '|' %}
           {% else %}
-            {% assign contact_labels = 'Email|LinkedIn|GitHub|Website' | split: '|' %}
+            {% assign contact_labels = 'Email|LinkedIn|GitHub|Portfolio' | split: '|' %}
           {% endif %}
           {% assign contact_separator = '' %}
           {% if contact_links.size > 0 %}
             <p class="profile-contact">
               {%- for link in contact_links -%}
                 {%- unless link == empty -%}
-                  {{- contact_separator -}}<a href="{{ link | escape }}">{{ contact_labels[forloop.index0] }}</a>
+                  {{- contact_separator -}}<a href="{{ link | escape }}"{% unless link contains 'mailto:' %} target="_blank" rel="noopener noreferrer"{% endunless %}>{{ contact_labels[forloop.index0] }}{% unless link contains 'mailto:' %} <span aria-hidden="true">&#8599;</span>{% endunless %}</a>
                   {%- assign contact_separator = '<span aria-hidden="true"> · </span>' -%}
                 {%- endunless -%}
               {%- endfor -%}
