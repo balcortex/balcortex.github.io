@@ -164,7 +164,7 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Technical Skills
 
-* **Data Analytics:** Databricks, PySpark, Spark SQL, Delta Lake, Microsoft Azure, Python, SQL.
+* **Data Analytics:** Databricks, PySpark, Spark SQL, Delta Lake, Microsoft Azure, Python, pandas, NumPy, SQL.
 * **Dashboards and Web Development:** Streamlit, HTML, CSS, JavaScript.
 * **AI:** Retrieval-augmented generation (RAG), local models, agentic workflows.
 * **Machine Learning:** Time-series analysis and forecasting, natural language processing, image processing, Keras, scikit-learn.
