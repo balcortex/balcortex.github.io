@@ -57,7 +57,7 @@
             <p class="profile-contact">
               {%- for link in contact_links -%}
                 {%- unless link == empty -%}
-                  {{- contact_separator -}}<a href="{{ link | escape }}"{% unless link contains 'mailto:' %} target="_blank" rel="noopener noreferrer"{% endunless %}>{{ contact_labels[forloop.index0] }}{% unless link contains 'mailto:' %} <span aria-hidden="true">&#8599;</span>{% endunless %}</a>
+                  {{- contact_separator -}}<a href="{{ link | escape }}"{% unless link contains 'mailto:' %} target="_blank" rel="noopener noreferrer"{% endunless %} style="white-space: nowrap;">{{ contact_labels[forloop.index0] }}{% unless link contains 'mailto:' %}&nbsp;<span aria-hidden="true">&#8599;</span>{% endunless %}</a>
                   {%- assign contact_separator = '<span aria-hidden="true"> · </span>' -%}
                 {%- endunless -%}
               {%- endfor -%}
