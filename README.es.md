@@ -48,10 +48,17 @@ Como Analista de Negocios en Sproule ERCE, aplico esta experiencia para automati
 ### Sproule ERCE, México
 *Analista de Negocios*, noviembre de 2026 - Actualidad
 
+* Automaticé un flujo de trabajo mensual de pronóstico basado en Excel como parte del equipo —cubriendo adquisición, limpieza, transformación de datos y generación de reportes—, reduciendo sustancialmente el trabajo manual y eliminando errores de copiar/pegar y alineación de filas.
+* Diseñé y construí una herramienta local de generación aumentada por recuperación (RAG) para el equipo de desarrollo, indexando hojas de cálculo, reportes, presentaciones y videos compartidos para responder preguntas sobre el modelo de pronóstico y su flujo de trabajo.
+* Integré diversos conjuntos de datos de oferta, demanda y mercado petrolero a través de pipelines de ingesta en Databricks y un pipeline automatizado de exportación a Excel, brindando al equipo de precios un mayor contexto de mercado.
+* Construí y desplegué tableros en Streamlit respaldados por SQL utilizados por el equipo de precios para generar pronósticos utilizados en toda la empresa, apoyándome en agentes de IA para acelerar las transformaciones de los pipelines y el diseño de la interfaz.
+
+<!-- Versión con cifras (conservada como referencia):
 * Automaticé un flujo de trabajo mensual de pronóstico basado en Excel como parte del equipo —cubriendo adquisición, limpieza, transformación de datos y generación de reportes—, ahorrando más de 40 horas semanales de trabajo manual y eliminando errores de copiar/pegar y alineación de filas.
 * Diseñé y construí una herramienta local de generación aumentada por recuperación (RAG) para el equipo de desarrollo, indexando 21 GB (16,718 archivos en 1,991 carpetas) de hojas de cálculo, reportes, presentaciones y videos para responder preguntas sobre el modelo de pronóstico y su flujo de trabajo.
 * Integré más de 10 conjuntos de datos de oferta, demanda y mercado petrolero a través de 3 pipelines de ingesta en Databricks y un pipeline automatizado de exportación a Excel, brindando al equipo de precios un mayor contexto de mercado.
 * Construí y desplegué tableros en Streamlit respaldados por SQL utilizados por el equipo de precios (20 personas) para generar pronósticos utilizados en toda la empresa, apoyándome en agentes de IA para acelerar las transformaciones de los pipelines y el diseño de la interfaz.
+-->
 
 *Asociado, Energy Insights*, agosto de 2024 - octubre de 2026
 

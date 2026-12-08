@@ -49,10 +49,17 @@ As a Business Analyst at Sproule ERCE, I apply that background to automating for
 ### Sproule ERCE, Mexico
 *Business Analyst*, November 2026 - Present
 
+* Automated a monthly Excel-based forecasting workflow as part of the team—covering data acquisition, cleaning, transformation, and report generation—substantially reducing manual effort and eliminating copy/paste and row-alignment errors.
+* Designed and built a local retrieval-augmented generation (RAG) tool for the development team, indexing the team's shared spreadsheets, reports, presentations, and videos to answer questions about the forecasting model and its workflow.
+* Integrated multiple oil supply, demand, and market datasets across Databricks ingestion pipelines and an automated Excel export pipeline, giving the pricing team broader market context.
+* Built and deployed SQL-backed Streamlit dashboards used by the pricing team to produce forecasts relied on across the company, leveraging AI agents to accelerate pipeline transformations and UI design.
+
+<!-- Numerical version (kept for reference):
 * Automated a monthly Excel-based forecasting workflow as part of the team—covering data acquisition, cleaning, transformation, and report generation—saving 40+ hours per week of manual work and eliminating copy/paste and row-alignment errors.
 * Designed and built a local retrieval-augmented generation (RAG) tool for the development team, indexing 21 GB (16,718 files across 1,991 folders) of spreadsheets, reports, presentations, and videos to answer questions about the forecasting model and its workflow.
 * Integrated 10+ oil supply, demand, and market datasets across 3 Databricks ingestion pipelines and an automated Excel export pipeline, giving the pricing team broader market context.
 * Built and deployed SQL-backed Streamlit dashboards used by the 20-person pricing team to produce forecasts relied on across the company, leveraging AI agents to accelerate pipeline transformations and UI design.
+-->
 
 *Associate, Energy Insights*, August 2024 - October 2026
 
