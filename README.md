@@ -108,7 +108,7 @@ Universidad Michoacana de San Nicolás de Hidalgo, México
 
 # Certifications
 
-* [DeepLearning.AI & Amazon Web Services: Generative AI with Large Language Models (2026)](./assets/certifications/coursera_generative_ai_with_llms.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/verify/OG99BWV2UT9E)
+* [DeepLearning AI: Generative AI with Large Language Models (2026)](./assets/certifications/coursera_generative_ai_with_llms.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/verify/OG99BWV2UT9E)
 
 * [Packt: Mastering Azure Databricks for Data Engineers Specialization (2026)](./assets/certifications/coursera_azure_databricks.pdf) - [[Online]](https://www.coursera.org/account/accomplishments/specialization/OQJSAKZDPQT0)
 
