@@ -40,7 +40,11 @@ Citizenship: Mexican
 
 # About Me
 
-Experienced engineer with expertise in renewable energy systems, data science, and machine learning. Developed groundbreaking techniques for optimizing photovoltaic systems' performance using deep reinforcement learning, including novel maximum power point tracking methods. Proficient in cloud computing services, like Microsoft Azure Cloud and Huawei Cloud services. Recently granted an AI certification from Huawei and selected for a fully-funded training program in Hangzhou, China, focusing on cutting-edge AI algorithms. Committed to driving sustainable solutions and staying at the forefront of emerging technologies.
+I’m an electrical engineer and data scientist working across machine learning, energy systems, and applied analytics. I build models and tools that help people understand how systems behave and make decisions with data.
+
+My Ph.D. research focused on applying machine learning and control methods to improve power extraction from solar photovoltaic systems. My work has also included time-series forecasting, global energy modeling, and visualizing energy transition scenarios.
+
+As a Business Analyst at Sproule ERCE, I apply that background to automating forecasting workflows, building data pipelines and dashboards, and making models easier to understand. One example is a local AI tool I built to answer questions about how a forecasting model works using its documentation and training materials.
 
 # Work Experience
 
