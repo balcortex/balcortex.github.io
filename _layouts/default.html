@@ -69,11 +69,6 @@
           <a href="#experience" data-profile-view="experience">{% if is_es %}Experiencia{% else %}Experience{% endif %}</a>
           <a href="#certifications" data-profile-view="certifications">{% if is_es %}Certificaciones{% else %}Certifications{% endif %}</a>
           <a href="#publications" data-profile-view="publications">{% if is_es %}Publicaciones{% else %}Publications{% endif %}</a>
-          {% if is_es %}
-            <a href="{{ '/' | relative_url }}" lang="en">English (EN)</a>
-          {% else %}
-            <a href="{{ '/es/' | relative_url }}" lang="es">Español (ES)</a>
-          {% endif %}
         </nav>
         <aside class="profile-highlights" aria-label="{% if is_es %}Resumen de habilidades y educación{% else %}Skills and education overview{% endif %}">
           <div><h2>{% if is_es %}Analítica de Datos{% else %}Data Analytics{% endif %}</h2><p>Databricks<br>Microsoft Azure<br>Python · SQL<br>{% if is_es %}Tableros{% else %}Dashboards{% endif %}</p></div>
@@ -132,6 +127,13 @@
         </aside>
       </header>
       <main id="main-content" class="profile-content">
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 1rem;">
+          {% if is_es %}
+            <a href="{{ '/' | relative_url }}" lang="en">English (EN)</a>
+          {% else %}
+            <a href="{{ '/es/' | relative_url }}" lang="es">Español (ES)</a>
+          {% endif %}
+        </div>
         {{ content }}
       </main>
       <footer class="profile-footer">
